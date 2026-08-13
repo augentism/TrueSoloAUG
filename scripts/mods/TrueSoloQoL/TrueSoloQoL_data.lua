@@ -22,6 +22,16 @@ return {
 				default_value = true,
 			},
 			{
+				setting_id = "keep_strike_team",
+				type = "checkbox",
+				default_value = true,
+			},
+			{
+				setting_id = "advertise_hub_presence",
+				type = "checkbox",
+				default_value = false,
+			},
+			{
 				setting_id = "toggle_pause",
 				type = "keybind",
 				default_value = {},

@@ -23,6 +23,14 @@ return {
 		en = "Skip intro cutscene",
 		["zh-cn"] = "跳过开局过场动画",
 	},
+	keep_strike_team = {
+		en = "Keep strike team when leaving a solo mission",
+		["zh-cn"] = "退出单人任务时保留战斗小队",
+	},
+	advertise_hub_presence = {
+		en = "Show as in the Mourningstar during solo missions",
+		["zh-cn"] = "单人任务期间显示为身处黎明星号",
+	},
 	toggle_pause = {
 		en = "Toggle gameplay pause",
 		["zh-cn"] = "开关游戏暂停",
